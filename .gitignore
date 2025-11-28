@@ -1,0 +1,25 @@
+# Fichiers compilés
+*.class
+*.jar
+
+# Dossiers de build
+bin/
+build/
+target/
+
+# Fichiers d'IDE
+.settings/
+.project
+.classpath
+*.iml
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Exceptions - garder le JAR client si nécessaire
+!RMIBanque_Client/lib/banqueClient.jar
